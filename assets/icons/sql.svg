@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 256 256" fill="none"><title>SQL</title><rect width="256" height="256" rx="60" fill="#242938"/><svg x="40" y="40" width="176" height="176" viewBox="0 0 160 160">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#BF91F3"/><stop offset="1" stop-color="#70A5FD"/></linearGradient></defs>
+<g stroke="url(#g)" stroke-width="10" fill="none" stroke-linecap="round">
+<ellipse cx="80" cy="26" rx="56" ry="18"/>
+<path d="M24 26v72c0 10 25 18 56 18s56-8 56-18V26"/>
+<path d="M24 62c0 10 25 18 56 18s56-8 56-18"/>
+</g>
+<text x="80" y="158" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif"
+ font-size="34" font-weight="700" letter-spacing="4" fill="#C0CAF5">SQL</text>
+</svg></svg>
