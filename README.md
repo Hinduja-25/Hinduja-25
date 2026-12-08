@@ -1,7 +1,6 @@
 <!--
-  GitHub profile README for Hinduja Simadhari.
-  Before publishing, replace these placeholders everywhere in this file (see SETUP.md):
-    YOUR_GITHUB_USERNAME · YOUR_LEETCODE_USERNAME · YOUR_LINKEDIN_ID · YOUR_PORTFOLIO_URL
+  GitHub profile README for Hinduja Simadhari (github.com/Hinduja-25).
+  Publish it from the repository Hinduja-25/Hinduja-25. See SETUP.md.
 -->
 
 <p align="center">
@@ -17,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=profile+views&color=BF91F3&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Hinduja-25&label=profile+views&color=BF91F3&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -110,14 +109,14 @@ I like building applications that are meaningful, scalable and intelligent, whet
 
 ## GitHub Analytics
 
-<!-- Cards in profile-summary-card-output/ are generated daily by .github/workflows/profile-summary-cards.yml -->
+<!-- Live cards: read straight from the GitHub API for Hinduja-25 each time the page loads (GitHub caches them for a few hours) -->
 <p align="center">
-  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats: stars earned, total commits, pull requests, issues and repositories contributed to" />
-  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most used programming languages, by commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hinduja-25&theme=tokyonight&animation=load" width="49%" alt="GitHub stats: stars earned, total commits, pull requests, issues and repositories contributed to" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hinduja-25&theme=tokyonight&animation=load" width="49%" alt="Most used programming languages, by commits" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&card_width=700&card_height=200&hide_border=true&border_radius=6&background=1A1B27&stroke=2F3350&ring=BF91F3&fire=BF91F3&currStreakNum=70A5FD&sideNums=70A5FD&currStreakLabel=BF91F3&sideLabels=38BDAE&dates=A9B1D6" width="98%" alt="Total contributions, current streak and longest streak" />
+  <img src="https://streak-stats.demolab.com/?user=Hinduja-25&card_width=700&card_height=200&hide_border=true&border_radius=6&background=1A1B27&stroke=2F3350&ring=BF91F3&fire=BF91F3&currStreakNum=70A5FD&sideNums=70A5FD&currStreakLabel=BF91F3&sideLabels=38BDAE&dates=A9B1D6" width="98%" alt="Total contributions, current streak and longest streak" />
 </p>
 
 ## Contribution Activity
@@ -125,14 +124,14 @@ I like building applications that are meaningful, scalable and intelligent, whet
 <!-- The snake is generated daily by .github/workflows/snake.yml and published to the "output" branch -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake-dark.svg" width="100%" alt="Contribution heatmap for the last year, with an animated snake eating the contribution cells" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hinduja-25/Hinduja-25/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hinduja-25/Hinduja-25/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/Hinduja-25/Hinduja-25/output/snake-dark.svg" width="100%" alt="Contribution heatmap for the last year, with an animated snake eating the contribution cells" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="Contribution activity graph over time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hinduja-25&theme=tokyonight&animation=load" width="98%" alt="Contribution activity graph over time" />
 </p>
 
 ## Achievements
@@ -149,7 +148,7 @@ I like building applications that are meaningful, scalable and intelligent, whet
       <sub>Rank in branch for<br />academic performance · CGPA 8.79</sub>
     </td>
     <td align="center" width="33%">
-      <h3>250+</h3>
+      <h3>280+</h3>
       <sub>Problems solved<br />on LeetCode</sub>
     </td>
   </tr>
@@ -164,8 +163,8 @@ I like building applications that are meaningful, scalable and intelligent, whet
 ## Problem Solving
 
 <p align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?ext=heatmap&font=JetBrains_Mono&border=0&radius=10&colors=1A1B27,24283B,C0CAF5,A9B1D6,BF91F3,38BDAE,E0AF68,F7768E" width="560" alt="LeetCode stats: problems solved by difficulty and a heatmap of daily submissions" />
+  <a href="https://leetcode.com/u/712AJPwTl6/">
+    <img src="https://leetcard.jacoblin.cool/712AJPwTl6?ext=heatmap&font=JetBrains_Mono&border=0&radius=10&colors=1A1B27,24283B,C0CAF5,A9B1D6,BF91F3,38BDAE,E0AF68,F7768E" width="560" alt="LeetCode stats: problems solved by difficulty and a heatmap of daily submissions" />
   </a>
 </p>
 
@@ -176,11 +175,11 @@ I like building applications that are meaningful, scalable and intelligent, whet
 ## Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID/"><img src="assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/hinduja-simhadri-965419316/"><img src="assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="mailto:hindujasimhadri@gmail.com"><img src="assets/icons/gmail.svg" width="44" height="44" alt="Email" title="Email" /></a>&nbsp;&nbsp;
-  <a href="YOUR_PORTFOLIO_URL"><img src="assets/icons/portfolio.svg" width="44" height="44" alt="Portfolio" title="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/"><img src="assets/icons/leetcode.svg" width="44" height="44" alt="LeetCode" title="LeetCode" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="assets/icons/github.svg" width="44" height="44" alt="GitHub" title="GitHub" /></a>
+  <a href="https://myportfolio-8l1x.onrender.com/"><img src="assets/icons/portfolio.svg" width="44" height="44" alt="Portfolio" title="Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/712AJPwTl6/"><img src="assets/icons/leetcode.svg" width="44" height="44" alt="LeetCode" title="LeetCode" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Hinduja-25"><img src="assets/icons/github.svg" width="44" height="44" alt="GitHub" title="GitHub" /></a>
 </p>
 
 <p align="center">

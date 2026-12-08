@@ -1,6 +1,16 @@
 # Setting up the profile README
 
-This guide covers publishing the profile, replacing placeholders and turning on the stats that update themselves. It takes about 10 minutes.
+Everything is already filled in with your real accounts:
+
+| | |
+|---|---|
+| GitHub | [Hinduja-25](https://github.com/Hinduja-25) |
+| LeetCode | [712AJPwTl6](https://leetcode.com/u/712AJPwTl6/) |
+| LinkedIn | [hinduja-simhadri-965419316](https://www.linkedin.com/in/hinduja-simhadri-965419316/) |
+| Portfolio | <https://myportfolio-8l1x.onrender.com/> |
+| Email | hindujasimhadri@gmail.com |
+
+Publishing takes about 5 minutes.
 
 ## What's in this folder
 
@@ -10,123 +20,57 @@ This guide covers publishing the profile, replacing placeholders and turning on 
 | `assets/banner.svg` | Animated hero banner (name, role, neural-network motif) |
 | `assets/divider.svg` | Gradient section divider |
 | `assets/icons/*.svg` | Self-hosted technology and social icons, all in the same tile style |
-| `.github/workflows/snake.yml` | Builds the contribution heatmap snake every day |
-| `.github/workflows/profile-summary-cards.yml` | Builds the stats, languages and activity-graph cards every day |
-
-The icons are stored in the repo, so they don't depend on any icon service staying online.
+| `.github/workflows/snake.yml` | Builds the animated contribution snake every day |
 
 ## 1. Create the profile repository
 
-1. On GitHub, create a **public** repository whose name is **exactly your GitHub username** (for example `hinduja-simadhari/hinduja-simadhari`). GitHub shows a "special repository" notice when the name is right.
-2. Upload everything in this folder, including the hidden `.github` folder, to the `main` branch.
+1. On GitHub, create a **public** repository named exactly **`Hinduja-25`**. GitHub shows a "special repository" notice when the name is right. Don't add a README there, because you're uploading this one.
+2. From this folder, push everything, including the hidden `.github` folder, to the `main` branch:
 
    ```bash
    git init -b main
    git add .
    git commit -m "Add profile README"
-   git remote add origin https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME.git
+   git remote add origin https://github.com/Hinduja-25/Hinduja-25.git
    git push -u origin main
    ```
 
-## 2. Replace the placeholders
+As soon as it's pushed, the profile shows your live GitHub stats, streak, activity graph and LeetCode stats. Only the snake needs the next step.
 
-`README.md` contains four placeholders. Replace every occurrence:
+## 2. Turn on the contribution snake
 
-| Placeholder | Replace with | Example |
-|---|---|---|
-| `YOUR_GITHUB_USERNAME` | Your GitHub username | `hinduja-simadhari` |
-| `YOUR_LEETCODE_USERNAME` | The name in your LeetCode profile URL, `leetcode.com/u/<name>/` | `hinduja_s` |
-| `YOUR_LINKEDIN_ID` | The part after `linkedin.com/in/` in your LinkedIn URL | `hinduja-simadhari` |
-| `YOUR_PORTFOLIO_URL` | Your full portfolio link, including `https://` | `https://hinduja.dev` |
+1. In the repository, go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, then click **Save**.
+2. Open the **Actions** tab. If GitHub asks, enable workflows.
+3. Select **Contribution snake** and click **Run workflow**.
 
-The examples are made up. Use your own values.
+After about a minute the snake is published to a new branch called `output`, and the image appears on your profile. From then on it updates every day at 00:00 UTC. It uses GitHub's built-in token, so no secret is needed.
 
-To replace them all at once, run one of these in this folder after editing the values:
+## 3. Recommended: set your display name
 
-```powershell
-# PowerShell (Windows)
-(Get-Content README.md -Raw) `
-  -replace 'YOUR_GITHUB_USERNAME', 'your-github-username' `
-  -replace 'YOUR_LEETCODE_USERNAME', 'your-leetcode-username' `
-  -replace 'YOUR_LINKEDIN_ID', 'your-linkedin-id' `
-  -replace 'YOUR_PORTFOLIO_URL', 'https://your-portfolio.com' |
-  Set-Content README.md -Encoding utf8
-```
-
-```bash
-# Git Bash / macOS / Linux
-sed -i \
-  -e 's/YOUR_GITHUB_USERNAME/your-github-username/g' \
-  -e 's/YOUR_LEETCODE_USERNAME/your-leetcode-username/g' \
-  -e 's/YOUR_LINKEDIN_ID/your-linkedin-id/g' \
-  -e 's#YOUR_PORTFOLIO_URL#https://your-portfolio.com#g' \
-  README.md
-```
-
-The email address in the Connect section (`hindujasimhadri@gmail.com`) comes from the resume. Change it in both places if you want a different one shown.
-
-If you don't have a portfolio site yet, delete the line containing `YOUR_PORTFOLIO_URL` in the Connect section rather than leaving a broken link.
-
-## 3. Turn on the automatic stats
-
-Both workflows run every day and can also be run by hand. They need two one-time settings.
-
-### a. Allow workflows to push
-
-Go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, then click **Save**.
-
-### b. Add a token for the analytics cards
-
-The analytics cards read your contribution data through the GitHub API, so they need a personal access token.
-
-1. Open <https://github.com/settings/personal-access-tokens/new> to create a **fine-grained token**.
-   - **Expiration:** 90 days is a good choice. Set a calendar reminder to renew it.
-   - **Repository access:** *Public repositories (read-only)*.
-   - Leave the account permissions at their defaults.
-
-   A **classic token** also works: create it at <https://github.com/settings/tokens/new> with the `public_repo` and `read:user` scopes.
-2. Copy the token. GitHub only shows it once.
-3. In your profile repository, go to **Settings → Secrets and variables → Actions → New repository secret**.
-4. Name the secret **`SUMMARY_GITHUB_TOKEN`**, paste the token and save.
-
-Never paste the token into a file. The workflow reads it from the secret.
-
-The snake workflow uses GitHub's built-in token and needs no secret.
-
-### c. Run both workflows once
-
-1. Open the **Actions** tab of the repository. If GitHub asks, enable workflows.
-2. Select **Contribution snake**, click **Run workflow**, then do the same for **Profile summary cards**.
-3. After about 2 minutes:
-   - the snake is on a new branch called `output`
-   - the cards are committed to `profile-summary-card-output/tokyonight/` on `main`
-
-Until that first run finishes, those images show as broken on the profile. That's expected.
-
-### Optional: count private work
-
-To include contributions from private repositories in the totals, open <https://github.com/settings/profile>, go to **Contribution settings**, and turn on **Include private contributions on my profile**. Then give the token read access to those repositories. Repository names are never shown on the cards.
+Your GitHub account has no display name set, so the activity-graph card shows `Hinduja-25` as its title. To show your name instead, open <https://github.com/settings/profile>, enter **Hinduja Simadhari** in **Name**, and save. The card picks it up within a few hours.
 
 ## 4. Where each statistic comes from
 
-Every number on the profile is generated from live data. None of it is typed in by hand.
+Every number on the profile is read from live data. None of it is typed in by hand.
 
 | README section | Shows | Source |
 |---|---|---|
-| Hero | Profile views | [komarev/github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter) (counts from the day you publish) |
+| Hero | Profile views | [github-profile-views-counter](https://github.com/antonkomarev/github-profile-views-counter) (counts from the day you publish) |
 | Hero | Typing animation | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) |
-| GitHub Analytics | Stars earned, total commits, pull requests, issues | `3-stats.svg` from [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) (workflow) |
-| GitHub Analytics | Most used languages | `2-most-commit-language.svg` (workflow) |
+| GitHub Analytics | Stars earned, total commits, pull requests, issues | [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) |
+| GitHub Analytics | Most used languages | github-profile-summary-cards |
 | GitHub Analytics | Total contributions, current streak, longest streak | [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) |
-| Contribution Activity | Heatmap and snake animation | [Platane/snk](https://github.com/Platane/snk) (workflow) |
-| Contribution Activity | Activity graph | `0-profile-details.svg` (workflow) |
+| Contribution Activity | Heatmap and snake animation | [Platane/snk](https://github.com/Platane/snk) (your workflow) |
+| Contribution Activity | Activity graph | github-profile-summary-cards |
 | Problem Solving | Problems solved by difficulty, submission heatmap | [LeetCode Stats Card](https://github.com/JacobLinCool/LeetCode-Stats-Card) |
 
-For the LeetCode card to work, your LeetCode profile must be public.
+GitHub caches README images for a few hours, so a new commit or solved problem can take a while to show.
+
+To count private work, open <https://github.com/settings/profile>, go to **Contribution settings**, and turn on **Include private contributions on my profile**.
 
 ### Why some popular widgets aren't used
 
-As of December 2026, the public instances of `github-readme-stats` and `github-readme-activity-graph` are switched off (they return *deployment paused* or *payment required*). Those cards are generated by your own workflow instead, which is more reliable.
+As of December 2026, the public instances of `github-readme-stats` and `github-readme-activity-graph` are switched off (they return *deployment paused* or *payment required*). github-profile-summary-cards provides the same information and is working.
 
 ## 5. Customising
 
@@ -142,21 +86,20 @@ As of December 2026, the public instances of `github-readme-stats` and `github-r
 
 **Typing lines.** Edit the `lines=` part of the typing-SVG URL in `README.md`. Lines are separated by `;` and spaces are written as `+`. Encode `&` as `%26`, `,` as `%2C` and `@` as `%40`.
 
-**Hide a language from the language card.** In `profile-summary-cards.yml`, set `EXCLUDE: "Jupyter Notebook,HTML"` (or similar).
+**Hide a language from the language card.** Add `&exclude=` to the `most-commit-language` URL, for example `&exclude=dart,html`.
 
 **Snake colours.** Edit `color_snake` and `color_dots` in `snake.yml`. `color_dots` must have exactly five colours: an empty cell first, then low to high activity.
 
 **Add a technology icon.** Download `https://skillicons.dev/icons?i=<name>` (the [list of names](https://github.com/tandpfun/skill-icons#icons-list) is in its README), save it as `assets/icons/<name>.svg` and add an `<img>` line to the right table cell, copying an existing one.
 
-**Keep the details current.** Update "third-year", the class year and the CGPA in the Achievements section as they change.
+**Keep the details current.** Every so often, update "third-year", the CGPA and the LeetCode count in the Achievements section. The LeetCode card itself always shows the live number.
 
 ## 6. Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| Snake or analytics images are broken | Run both workflows from the Actions tab (step 3c) and check that they finished green. |
-| Profile summary cards workflow fails with `401` or `Bad credentials` | The token has expired or the secret name is wrong. Create a new token and update `SUMMARY_GITHUB_TOKEN`. |
-| Workflow fails with `403` when pushing | Workflow permissions are still read-only (step 3a). |
-| A card shows old numbers | GitHub caches images for a few hours. The cards refresh daily. |
-| The LeetCode card says the user isn't found | Check the username in your LeetCode profile URL and make sure the profile is public. |
-| A hosted card (streak, LeetCode, typing, views) goes down | These run on their authors' servers. Both the streak and LeetCode projects can be self-hosted for free; see the links in section 4. |
+| The snake image is broken | Run the **Contribution snake** workflow from the Actions tab (step 2) and check that it finished green. |
+| The snake workflow fails with `403` when pushing | Workflow permissions are still read-only (step 2.1). |
+| A card shows old numbers | GitHub caches images for a few hours. |
+| The LeetCode card is empty | Make sure your LeetCode profile is public. |
+| A hosted card goes down | The cards run on their authors' free servers. github-profile-summary-cards can also run as a GitHub Action in your own repo, and the streak and LeetCode cards can be self-hosted; see the links in section 4. |
